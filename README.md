@@ -1,0 +1,2 @@
+# config-hs
+Design Idea
